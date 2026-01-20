@@ -1,0 +1,110 @@
+/* Global Styles */
+html,
+body {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  background: linear-gradient(135deg, #2C3E50 0%, #4CA1AF 100%);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Glassmorphism Card */
+.form-signin {
+  max-width: 400px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+.logo-container img {
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.3));
+    transition: transform 0.3s ease;
+}
+
+.logo-container img:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* Form Inputs */
+.form-floating {
+    position: relative;
+}
+
+.form-floating .form-control {
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 10px;
+    padding-left: 45px; /* Space for icon if needed, though floating label handles it */
+}
+
+.form-floating .form-control:focus {
+    box-shadow: 0 0 0 4px rgba(76, 161, 175, 0.3);
+    background: #fff;
+}
+
+.form-floating label {
+    padding-left: 15px;
+    color: #6c757d;
+}
+
+.form-signin input[type="email"] {
+  margin-bottom: -1px;
+}
+
+.form-signin input[type="password"] {
+  margin-bottom: 10px;
+}
+
+/* Button Styling */
+.btn-login {
+    background: linear-gradient(45deg, #4CA1AF 0%, #2C3E50 100%);
+    background-size: 200% auto;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.5s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.btn-login:hover {
+    background-position: right center;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.btn-login:active {
+    transform: translateY(1px);
+}
+
+/* Links */
+.hover-underline:hover {
+    text-decoration: underline !important;
+}
