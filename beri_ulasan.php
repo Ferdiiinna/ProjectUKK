@@ -14,7 +14,7 @@ if (!isset($_GET['id_buku'])) {
 
 $id_buku = $_GET['id_buku'];
 
-// Ambil data buku
+// Ambil data bukuuu
 $query = "SELECT * FROM buku WHERE id_buku = '$id_buku'";
 $result = mysqli_query($conn, $query);
 $buku = mysqli_fetch_assoc($result);
